@@ -1,164 +1,144 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:1e1b4b,100:6366f1&height=210&section=header&text=Aman%20Jaiswal&fontSize=58&fontColor=f8fafc&fontAlignY=38&desc=AI%2FML%20Engineer%20%7C%20LLM%20Agents%20%26%20RAG%20%7C%20IIT%20Ropar&descSize=18&descAlignY=58&descColor=c7d2fe&animation=fadeIn" alt="Aman Jaiswal Header" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,55:1e1b4b,100:6366f1&height=210&section=header&text=Aman%20Jaiswal&fontSize=58&fontColor=f8fafc&fontAlignY=38&desc=I%20build%20AI%20for%20language%2C%20speech%20and%20real-world%20data&descSize=18&descAlignY=58&descColor=c7d2fe&animation=fadeIn" alt="Aman Jaiswal, AI/ML engineer">
 
-<a href="https://portfolio-aman-sigma-one.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=3200&pause=900&color=A78BFA&center=true&vCenter=true&width=720&lines=Building+production+AI+systems+that+actually+ship.;LLM+Agents+%C2%B7+RAG+Pipelines+%C2%B7+22+Indic+Languages+ASR;MHIPEX+Research+(CLEF+HIPE-2026+%C2%B7+0.6094+MR);2x+National+Hackathon+Winner+%C2%B7+IIT+BHU+%26+IISc" alt="Typing Animation" />
-</a>
-
-<br /><br />
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-Live-6366F1?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-aman-sigma-one.vercel.app/)
-[![Resume PDF](https://img.shields.io/badge/Resume-PDF-161B22?style=for-the-badge&logo=adobeacrobatreader&logoColor=818CF8)](https://portfolio-aman-sigma-one.vercel.app/resume.pdf)
-[![MHIPEX Paper](https://img.shields.io/badge/MHIPEX_Paper-37_pp._PDF-161B22?style=for-the-badge&logo=googlescholar&logoColor=A78BFA)](https://portfolio-aman-sigma-one.vercel.app/papers/mhipex.pdf)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aman-jaiswal-05b962212/)
-[![Email](https://img.shields.io/badge/Email-aerraj50@gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:aerraj50@gmail.com)
-
-<img src="https://komarev.com/ghpvc/?username=amanraj74&color=6366f1&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
-&nbsp;
-<img src="https://img.shields.io/badge/Status-Open_to_AI%2FML_Roles-10B981?style=flat-square" alt="Status" />
-&nbsp;
-<img src="https://img.shields.io/badge/Location-Ranchi%2C_India-161B22?style=flat-square&logo=googlemaps&logoColor=818CF8" alt="Location" />
+<h3>नमस्ते &nbsp; নমস্কার &nbsp; வணக்கம் &nbsp; నమస్కారం &nbsp; ನಮಸ್ಕಾರ &nbsp; നമസ്കാരം &nbsp; ਸਤ ਸ੍ਰੀ ਅਕਾਲ</h3>
 
 </div>
-
-<br />
-
-## `01` · About
-
-```yaml
-name: Aman Jaiswal
-education:
-  - BSc (Computer Applications), Ranchi University (2023–2027)
-  - Major in Artificial Intelligence, IIT Ropar (2025–2026)
-focus: [LLM Agents, RAG Systems, Multilingual Indic ASR, Graph ML & XAI]
-status: Open to AI/ML Engineer, Applied AI & GenAI roles (2026–2027)
-```
-
-I design and ship **end-to-end AI/ML systems** — from calibrated transformer research and noisy multilingual speech pipelines across **22 Indian languages** to FastAPI services, Docker deployments, and explainable risk dashboards.
-
----
-
-## `02` · Research Spotlight
-
-<div align="center">
-
-| **MHIPEX · CLEF HIPE-2026** |
-| :--- |
-| **A Calibrated Transformer Ensemble for Multilingual Person–Place Relation Extraction in Historical Newspapers** |
-| *Aman Jaiswal · National Institute of Technology Kurukshetra* |
-| Introduces **RLAE (Relation-Specific Language-Adaptive Ensemble)** routing `mDeBERTa-v3` and `XLM-RoBERTa Large` per relation (`at`, `isAt`) and language (`EN`, `FR`, `DE`). |
-| ![Test MR](https://img.shields.io/badge/Official_Test_MR-0.6094_±_0.0016-6366F1?style=flat-square) ![Beats 1st](https://img.shields.io/badge/vs_1st_Place_HIPE-0.5842_(LIA--Avignon)-10B981?style=flat-square) ![vs LLM](https://img.shields.io/badge/vs_Mistral--7B-%2B18.67_pp-A78BFA?style=flat-square) ![HIPE22](https://img.shields.io/badge/HIPE--2022_Transfer-0.5891_MR-161B22?style=flat-square) |
-| [![Read Paper](https://img.shields.io/badge/Read_Full_Paper-PDF_(37_pp.)-818CF8?style=for-the-badge&logo=adobeacrobatreader&logoColor=0D1117)](https://portfolio-aman-sigma-one.vercel.app/papers/mhipex.pdf) &nbsp; [![Source Code](https://img.shields.io/badge/Source_Code-GitHub-161B22?style=for-the-badge&logo=github&logoColor=white)](https://github.com/amanraj74/MHIPEX) |
-
-</div>
-
----
-
-## `03` · Experience Timeline
-
-| Period | Role | Organization | Impact |
-| :--- | :--- | :--- | :--- |
-| **Aug – Oct 2026** | **AI/ML Intern** | Jilo Health | AI chatbot evaluation, prompt management, persistent session history & tuning |
-| **May 15 – Jul 15, 2026** | **AI/ML Intern** | VLED Lab, IIT Ropar | Spurti AI platform — FastAPI REST APIs, analytics modules, CI/CD & benchmarking |
-| **Jun – Jul 2026** | **BSERC Intern** | Bharat Space Education Research Centre | OSCAR OSINT dashboard (7 sources, 50+ countries, 213 passing tests, MLflow) |
-| **Summer 2026** | **Summer Research Intern** | NIT Kurukshetra | Authored MHIPEX (37 pp., `0.6094 MR`), OCR robustness & dynamic SPARQL RAG |
-| **Aug 2025 – Jan 2026** | **AI Research Intern** | Annam.ai (IIT Ropar) · *Prof. Sudarshan Iyengar* | Whisper & Wav2Vec2 ASR across 22 Indic languages, 30 state-wise KCC datasets |
-| **Sep – Nov 2025** | **Software Engineering Intern** | Infosys Springboard | KnowMap platform — JWT/RBAC auth, RDF knowledge graphs & ingestion pipelines |
-
-<sub>*Additional roles: **GSSoC 2026** (Open Source & AI/Agents) · **Kotak Life** (Jan–Jun 2026) · **HEProAI** (Jan–Mar 2026) · **Codec Technologies** (Jun–Jul 2025).*</sub>
-
----
-
-## `04` · Featured Projects
-
-| Project | Key Result | Stack | Links |
-| :--- | :--- | :--- | :---: |
-| **Abuse-Ring Sentinel** | **99.35% ROC-AUC** · **0.859 F1** · **7/7 fraud rings** · **0.48% FPR** *(Razorpay AI Buildathon R3)* | `LightGBM` `NetworkX` `SHAP` | [Code](https://github.com/amanraj74/razorpay-abuse-ring-sentinel) |
-| **OSCAR** | Multi-source OSINT threat intelligence with LLM agents & **213 tests** | `Python` `LLM Agents` `Docker` | [Code](https://github.com/amanraj74/-OSCAR---Analysis-Reporting-AI-Based-Military-Intelligence-) |
-| **MHIPEX** | Calibrated ensemble beating **CLEF HIPE-2026** top leaderboard entries | `PyTorch` `mDeBERTa-v3` `XLM-R` | [Paper](https://portfolio-aman-sigma-one.vercel.app/papers/mhipex.pdf) · [Code](https://github.com/amanraj74/MHIPEX) |
-| **Multilingual Voice RAG** | Voice-to-answer QA in **22 Indian languages** via **IndicConformer (600M)** | `ChromaDB` `FastAPI` `Streamlit` | [Code](https://github.com/amanraj74/multilingual-voice-rag) |
-| **HirePilot** | AI ATS with explainable match scoring & 7-stage Kanban *(IIT Bombay DevFusion R3)* | `TypeScript` `React` `AI Engine` | [Live](https://hirepilot-aman.vercel.app/) · [Code](https://github.com/amanraj74/hirepilot) |
-| **NeuroHack** | EEG emotion recognition — **~95% noise removed**, **63.86% acc.** *(IITM Top 10)* | `PyTorch` `MNE-Python` `Ensembles` | [Code](https://github.com/amanraj74/Neurohack) |
-| **BharatTrend Analytics** | E-commerce sales predictor across **13,950+ products** (**97.46% acc.**) | `scikit-learn` `RF` `Streamlit` | [Code](https://github.com/amanraj74/BharatTrend-Analytics) |
-| **Cross-Asset Portfolio** | Markowitz optimization across 12 assets — **1.458 Sharpe** *(IISc Winner)* | `Python` `NumPy` `SciPy` | [Code](https://github.com/amanraj74/Arbitrage-Arena-2025-IISc-Bangalore) |
 
 <p align="center">
-  <a href="https://portfolio-aman-sigma-one.vercel.app/#/projects">
-    <img src="https://img.shields.io/badge/Explore_All_16_Projects_on_Portfolio-→-161B22?style=for-the-badge&logo=vercel&logoColor=818CF8" alt="All 16 Projects" />
-  </a>
+  <a href="https://portfolio-aman-sigma-one.vercel.app/"><b>Portfolio</b></a> &nbsp;&nbsp;
+  <a href="https://portfolio-aman-sigma-one.vercel.app/resume.pdf"><b>Résumé</b></a> &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/aman-jaiswal-05b962212/"><b>LinkedIn</b></a> &nbsp;&nbsp;
+  <a href="mailto:aerraj50@gmail.com"><b>Email</b></a>
 </p>
 
+## Hi, I’m Aman
+
+I’m an AI/ML engineer from Ranchi, India. I like taking a model past the notebook: putting an API around it, testing it, shipping it, and making its decisions explainable.
+
+Most of my work sits around LLM agents, retrieval (RAG) and speech recognition for Indian languages. I’m studying Computer Applications at Ranchi University (2023–2027) and took a Major in Artificial Intelligence at IIT Ropar (2025–2026).
+
+```console
+aman@ranchi:~$ cat looking_for.txt
+AI/ML Engineer, Applied AI and GenAI roles
+If you have a hard problem in language or speech, write to me.
+```
+
+## Selected work
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/amanraj74/razorpay-abuse-ring-sentinel">Abuse-Ring Sentinel</a></h3>
+<p>Finds coordinated fraud rings using graph features and explains each risk score.</p>
+<p><b>99.35% ROC-AUC, 0.859 F1, 0.48% false positives, 7 of 7 rings found</b></p>
+<sub>LightGBM, NetworkX, SHAP. Built for the Razorpay AI Buildathon.</sub>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/amanraj74/multilingual-voice-rag">Multilingual Voice RAG</a></h3>
+<p>Ask a question out loud and get an answer from your documents.</p>
+<p><b>Works across 22 Indian languages</b></p>
+<sub>IndicConformer 600M, ChromaDB, FastAPI, Streamlit.</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/amanraj74/-OSCAR---Analysis-Reporting-AI-Based-Military-Intelligence-">OSCAR</a></h3>
+<p>Threat intelligence from open sources, collected and analysed with LLM agents.</p>
+<p><b>7 sources, 50+ countries, 213 passing tests</b></p>
+<sub>Python, LLM agents, Docker, MLflow.</sub>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/amanraj74/hirepilot">HirePilot</a></h3>
+<p>An applicant tracking system that shows why a candidate got their match score.</p>
+<p><b>7-stage hiring board</b> · <a href="https://hirepilot-aman.vercel.app/">try it live</a></p>
+<sub>TypeScript, React. IIT Bombay DevFusion, round 3.</sub>
+</td>
+</tr>
+</table>
+
+| More projects | What it does | Result |
+| :-- | :-- | :-- |
+| [NeuroHack](https://github.com/amanraj74/Neurohack) | Emotion recognition from EEG signals | 63.86% accuracy, IIT Madras top 10 |
+| [BharatTrend Analytics](https://github.com/amanraj74/BharatTrend-Analytics) | E-commerce sales prediction over 13,950+ products | 97.46% accuracy |
+| [Cross-Asset Portfolio](https://github.com/amanraj74/Arbitrage-Arena-2025-IISc-Bangalore) | Markowitz optimisation across 12 assets | 1.458 Sharpe, winner at IISc |
+| [DeepGuard-AI](https://github.com/amanraj74/DeepGuard-AI) | Media analysis with a Vision Transformer | FastAPI and Streamlit app |
+
+[See all 16 projects on my portfolio](https://portfolio-aman-sigma-one.vercel.app/#/projects)
+
+## Research
+
+### MHIPEX: who was where, according to old newspapers?
+
+A calibrated transformer ensemble that extracts person–place relations from historical newspapers in English, French and German, built on the CLEF HIPE-2026 task.
+
+The main idea, **RLAE** (Relation-Specific Language-Adaptive Ensemble), chooses how to combine `mDeBERTa-v3` and `XLM-RoBERTa Large` for each relation and language. It reaches **0.6094 ± 0.0016 macro recall** on the official test set. This is my own evaluation, not an official shared-task submission.
+
+[Read the paper (37 pages)](https://portfolio-aman-sigma-one.vercel.app/papers/mhipex.pdf) · [Browse the code](https://github.com/amanraj74/MHIPEX)
+
+## Where I’ve worked
+
+| When | Role and place | What I did |
+| :-- | :-- | :-- |
+| Aug – Oct 2026 | **AI/ML Intern**<br>Jilo Health | Evaluated and tuned an AI chatbot, managed prompts, added persistent chat history |
+| May – Jul 2026 | **AI/ML Intern**<br>VLED Lab, IIT Ropar | Built REST APIs, analytics, CI/CD and benchmarks for the Spurti AI platform |
+| Jun – Jul 2026 | **Intern**<br>Bharat Space Education Research Centre | Built the OSCAR intelligence dashboard |
+| Summer 2026 | **Research Intern**<br>NIT Kurukshetra | Wrote MHIPEX, studied OCR robustness and SPARQL-based RAG |
+| Aug 2025 – Jan 2026 | **AI Research Intern**<br>Annam.ai, IIT Ropar (Prof. Sudarshan Iyengar) | Speech recognition with Whisper and Wav2Vec2 across 22 Indic languages; 30 state-wise KCC datasets |
+| Sep – Nov 2025 | **Software Engineering Intern**<br>Infosys Springboard | Built auth, RDF knowledge graphs and data ingestion for KnowMap |
+
+<details>
+<summary>Other roles</summary>
+<br>
+
+- GSSoC 2026, open source and AI agents
+- Kotak Life (Jan – Jun 2026)
+- HEPro AI, AI/ML Intern (Jan – Mar 2026)
+- Codec Technologies (Jun – Jul 2025)
+
+</details>
+
+## Hackathons and recognition
+
+| Result | Event |
+| :-- | :-- |
+| 🥇 **Winner** | Eureka’26, IIT (BHU) Varanasi, 2026 |
+| 🥇 **Winner** | Arbitrage Arena, IISc Bangalore, 2025 |
+| Top 10 of 1,000+ teams | Shaastra NeuroHack, IIT Madras, 2026 |
+| Finalist, top 25 | HackMaxtrix 2.0 × Jilo Health, IIT Patna, 2026 |
+| Finalist, 1,800+ teams | GenAI Hackathon (Pathway), IIT Ropar, 2025 |
+| Finalist | Quadruped Challenge, IIT Bhubaneswar, 2025 |
+| Round 3 shortlist | Razorpay AI Buildathon, 2026 |
+| Round 2 qualifier | Flipkart GRiD 8.0, 2026 |
+
+I was also a Google Student Ambassador and Cloud Arcade Legend (2025), and hold a Python with Machine Learning certificate from NIT Warangal.
+
+## Toolbox
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,fastapi,flask,docker,git,githubactions,linux,js,ts,react,postgres,sqlite&perline=14" alt="Python, PyTorch, TensorFlow, FastAPI, Flask, Docker, Git, GitHub Actions, Linux, JavaScript, TypeScript, React, PostgreSQL, SQLite">
+</p>
+
+| Area | What I use |
+| :-- | :-- |
+| LLMs and retrieval | Hugging Face, LangChain, LLM agents, RAG, ChromaDB, FAISS |
+| Speech and language | Whisper, Wav2Vec2, IndicConformer, mDeBERTa, XLM-R |
+| Classic ML and explainability | scikit-learn, LightGBM, SHAP, NetworkX, pandas, NumPy |
+| Shipping | FastAPI, Docker, GitHub Actions, MLflow, Streamlit |
+
+## Activity
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=amanraj74&hide_border=true&background=00000000&ring=6366f1&fire=0891b2&currStreakLabel=6366f1&currStreakNum=6366f1&sideNums=6366f1&sideLabels=7d8590&dates=7d8590" alt="GitHub contribution streak">
+</p>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=amanraj74&bg_color=00000000&color=7d8590&line=6366f1&point=0891b2&area=true&area_color=6366f1&hide_border=true" alt="GitHub contribution graph">
+
 ---
 
-## `05` · Tech Stack
+<p align="center">
+  Thanks for reading. The quickest way to reach me is <a href="mailto:aerraj50@gmail.com">aerraj50@gmail.com</a>.
+</p>
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,fastapi,flask,docker,git,github,linux,js,ts,react,postgres,sqlite&perline=7&theme=dark" alt="Core Tech Icons" />
-
-<br /><br />
-
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-161B22?style=flat-square&logo=huggingface&logoColor=FFD21E)
-![LangChain](https://img.shields.io/badge/LangChain-161B22?style=flat-square&logo=langchain&logoColor=818CF8)
-![Whisper](https://img.shields.io/badge/Whisper_%26_Wav2Vec2-161B22?style=flat-square&logo=openai&logoColor=A78BFA)
-![IndicConformer](https://img.shields.io/badge/IndicConformer_600M-161B22?style=flat-square&color=1E1B4B)
-![RAG](https://img.shields.io/badge/RAG_%26_LLM_Agents-161B22?style=flat-square&color=312E81)
-![ChromaDB](https://img.shields.io/badge/ChromaDB_%26_FAISS-161B22?style=flat-square&color=161B22)
-![LightGBM](https://img.shields.io/badge/LightGBM_%26_SHAP-161B22?style=flat-square&color=161B22)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-161B22?style=flat-square&logo=scikit-learn&logoColor=F7931E)
-![Pandas](https://img.shields.io/badge/Pandas-161B22?style=flat-square&logo=pandas&logoColor=818CF8)
-![NumPy](https://img.shields.io/badge/NumPy-161B22?style=flat-square&logo=numpy&logoColor=4DABCF)
-![Streamlit](https://img.shields.io/badge/Streamlit-161B22?style=flat-square&logo=streamlit&logoColor=FF4B4B)
-![CI/CD](https://img.shields.io/badge/GitHub_Actions_%26_CI%2FCD-161B22?style=flat-square&logo=githubactions&logoColor=818CF8)
-
-</div>
-
----
-
-## `06` · Honors & Recognition
-
-<div align="center">
-
-| | Achievement | Event / Organization | Year |
-| :---: | :--- | :--- | :---: |
-| 🥇 | **Winner** | Eureka'26 Hackathon · **IIT (BHU) Varanasi** | 2026 |
-| 🥇 | **Winner** | Arbitrage Arena · **IISc Bangalore** | 2025 |
-| 🛡️ | **Round 3 Shortlisted** | Leadership Connect · **Razorpay AI Buildathon** | 2026 |
-| 🧠 | **Top 10 Finalist** | Shaastra NeuroHack · **IIT Madras** *(1,000+ teams)* | 2026 |
-| ⚡ | **Round 2 Qualified** | **Flipkart GRiD 8.0** | 2026 |
-| 🥈 | **Finalist (Top 25)** | HackMaxtrix 2.0 × **Jilo Health** · **IIT Patna** | 2026 |
-| 🚀 | **Finalist** | GenAI (Pathway Live) · **IIT Ropar** *(1,800+ teams)* | 2025 |
-| 🤖 | **Finalist** | Quadruped Challenge · **IIT Bhubaneswar** | 2025 |
-| 📜 | **Certified** | Python with Machine Learning · **NIT Warangal** | — |
-| 🎓 | **Campus Lead** | **Google Student Ambassador** & Cloud Arcade Legend | 2025 |
-
-</div>
-
----
-
-## `07` · GitHub Analytics
-
-<div align="center">
-
-<img height="162" src="https://github-readme-stats.vercel.app/api?username=amanraj74&show_icons=true&hide_border=true&bg_color=0d1117&title_color=818cf8&icon_color=a78bfa&text_color=c9d1d9&ring_color=6366f1" alt="GitHub Stats" />
-&nbsp;
-<img height="162" src="https://streak-stats.demolab.com/?user=amanraj74&hide_border=true&background=0d1117&stroke=1e293b&ring=6366f1&fire=a78bfa&currStreakLabel=818cf8&currStreakNum=f8fafc&sideNums=f8fafc&sideLabels=94a3b8&dates=64748b" alt="GitHub Streak" />
-
-<br />
-
-<img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=amanraj74&layout=compact&hide_border=true&bg_color=0d1117&title_color=818cf8&text_color=c9d1d9&langs_count=6" alt="Top Languages" />
-
-<br /><br />
-
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=amanraj74&bg_color=0d1117&color=94a3b8&line=818cf8&point=e2e8f0&area=true&area_color=6366f1&hide_border=true" alt="Contribution Graph" />
-
-</div>
-
-<br />
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,45:1e1b4b,100:0d1117&height=120&section=footer&text=Always+building,+evaluating+%26+shipping+applied+AI.&fontSize=20&fontColor=e0e7ff&fontAlignY=62&animation=fadeIn" alt="Footer Wave" />
-
-</div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,45:1e1b4b,100:0d1117&height=110&section=footer" alt="">
